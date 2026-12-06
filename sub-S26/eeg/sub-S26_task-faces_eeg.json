@@ -1,0 +1,27 @@
+{
+  "TaskName": "faces",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 500,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 5197.898,
+  "RecordingType": "continuous",
+  "EEGReference": "FCz",
+  "EEGGround": "FPz",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 60,
+  "EOGChannelCount": 4,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "BrainAmp + actiCAP snap 60ch",
+  "SoftwareVersions": "BrainVision Recorder v1.22.0101",
+  "TaskDescription": "Emotion recognition of 3D virtual-reality facial expressions (neutral, happy, angry, surprised) across 3 virtual identities under monoscopic and stereoscopic viewing conditions.",
+  "HardwareFilters": {
+    "Lowpass": {
+      "CutoffFrequency": 131,
+      "Unit": "Hz"
+    }
+  }
+}

@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Converted 33 continuous raw-cleansed EEG recordings (00_raw_fif) from Edmond doi:10.17617/3.cq2vxx (CC0-1.0) to BrainVision BIDS with behavioral trial alignment and verbatim Humboldt-Universität zu Berlin ethics approval.

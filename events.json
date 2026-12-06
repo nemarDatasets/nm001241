@@ -1,0 +1,52 @@
+{
+  "trial_type": {
+    "Description": "BrainVision / MNE event marker.",
+    "Levels": {
+      "Stimulus/S 11": "Trial onset marker.",
+      "Stimulus/S 13": "Response prompt / post-stimulus marker.",
+      "Stimulus/S 14": "Response or feedback marker.",
+      "Stimulus/S 15": "Response or feedback marker.",
+      "Stimulus/S 16": "Trial end marker.",
+      "Stimulus/S111..S234": "3-digit face stimulus onset marker: 1st digit = viewing (1 mono, 2 stereo), 2nd digit = avatar ID (1..3), 3rd digit = emotion (1 neutral, 2 happy, 3 angry, 4 surprised per vr2f make_epochs.py).",
+      "NewSegment": "Recording segment boundary."
+    }
+  },
+  "block_type": {
+    "Description": "Trial phase from Unity trial_results.csv (training vs experiment)."
+  },
+  "block_num": {
+    "Description": "Block index within session."
+  },
+  "trial_num": {
+    "Description": "Sequential trial index."
+  },
+  "viewing_condition": {
+    "Description": "Stereoscopic viewing condition.",
+    "Levels": {
+      "mono": "Monoscopic",
+      "stereo": "Stereoscopic"
+    }
+  },
+  "avatar_id": {
+    "Description": "Virtual face stimulus identity (id1, id2, id3)."
+  },
+  "emotion": {
+    "Description": "Facial expression category.",
+    "Levels": {
+      "neutral": "Neutral",
+      "happy": "Happy",
+      "angry": "Angry",
+      "surprised": "Surprised"
+    }
+  },
+  "selected_emotion": {
+    "Description": "Participant emotion response (-1 if no response)."
+  },
+  "correct_response": {
+    "Description": "Response accuracy (1=correct, 0=incorrect)."
+  },
+  "response_time": {
+    "Description": "Response time.",
+    "Units": "s"
+  }
+}
