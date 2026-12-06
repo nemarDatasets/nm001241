@@ -1,6 +1,6 @@
 {
-  "Name": "Klotzsche et al., 2025: EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality",
-  "Version": "1.0.1",
+  "Name": "EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality",
+  "Version": "1.0.2",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC0-1.0",

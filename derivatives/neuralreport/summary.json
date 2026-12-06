@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-06T09:35:43+00:00",
   "dataset_id": "bids",
-  "dataset_title": "Klotzsche et al., 2025: EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality",
+  "dataset_title": "EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",

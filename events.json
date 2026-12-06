@@ -1,37 +1,106 @@
 {
+  "onset": {
+    "Description": "Event onset relative to the start of the recording.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration.",
+    "Units": "s"
+  },
   "trial_type": {
-    "Description": "BrainVision / MNE event marker.",
+    "Description": "BrainVision marker string from the upstream recording.",
     "Levels": {
-      "Stimulus/S 11": "Trial onset marker.",
-      "Stimulus/S 13": "Response prompt / post-stimulus marker.",
-      "Stimulus/S 14": "Response or feedback marker.",
-      "Stimulus/S 15": "Response or feedback marker.",
-      "Stimulus/S 16": "Trial end marker.",
-      "Stimulus/S111..S234": "3-digit face stimulus onset marker: 1st digit = viewing (1 mono, 2 stereo), 2nd digit = avatar ID (1..3), 3rd digit = emotion (1 neutral, 2 happy, 3 angry, 4 surprised per vr2f make_epochs.py).",
-      "NewSegment": "Recording segment boundary."
+      "Master/M  1": "Marker present in the upstream 00_raw_fif recording; its meaning is not documented in the upstream deposit or paper.",
+      "NewSegment": "BrainVision recorder 'New Segment' boundary carried over from the upstream 00_raw_fif recording.",
+      "NewSegment_LostSamples: 1": "BrainVision recorder segment boundary annotated with 'LostSamples: 1' in the upstream 00_raw_fif recording (value carried over verbatim; it is a recorder sample-loss counter, not a date or time).",
+      "NewSegment_LostSamples: 1341126662": "BrainVision recorder segment boundary annotated with 'LostSamples: 1341126662' in the upstream 00_raw_fif recording (value carried over verbatim; it is a recorder sample-loss counter, not a date or time; values of this size are implausible as real sample counts and likely reflect a recorder counter artefact).",
+      "NewSegment_LostSamples: 1363214336": "BrainVision recorder segment boundary annotated with 'LostSamples: 1363214336' in the upstream 00_raw_fif recording (value carried over verbatim; it is a recorder sample-loss counter, not a date or time; values of this size are implausible as real sample counts and likely reflect a recorder counter artefact).",
+      "NewSegment_LostSamples: 2": "BrainVision recorder segment boundary annotated with 'LostSamples: 2' in the upstream 00_raw_fif recording (value carried over verbatim; it is a recorder sample-loss counter, not a date or time).",
+      "NewSegment_LostSamples: 3": "BrainVision recorder segment boundary annotated with 'LostSamples: 3' in the upstream 00_raw_fif recording (value carried over verbatim; it is a recorder sample-loss counter, not a date or time).",
+      "NewSegment_LostSamples: 3015": "BrainVision recorder segment boundary annotated with 'LostSamples: 3015' in the upstream 00_raw_fif recording (value carried over verbatim; it is a recorder sample-loss counter, not a date or time).",
+      "NewSegment_LostSamples: 3024": "BrainVision recorder segment boundary annotated with 'LostSamples: 3024' in the upstream 00_raw_fif recording (value carried over verbatim; it is a recorder sample-loss counter, not a date or time).",
+      "NewSegment_LostSamples: 3028": "BrainVision recorder segment boundary annotated with 'LostSamples: 3028' in the upstream 00_raw_fif recording (value carried over verbatim; it is a recorder sample-loss counter, not a date or time).",
+      "NewSegment_LostSamples: 3152": "BrainVision recorder segment boundary annotated with 'LostSamples: 3152' in the upstream 00_raw_fif recording (value carried over verbatim; it is a recorder sample-loss counter, not a date or time).",
+      "NewSegment_LostSamples: 3637": "BrainVision recorder segment boundary annotated with 'LostSamples: 3637' in the upstream 00_raw_fif recording (value carried over verbatim; it is a recorder sample-loss counter, not a date or time).",
+      "NewSegment_LostSamples: 3741": "BrainVision recorder segment boundary annotated with 'LostSamples: 3741' in the upstream 00_raw_fif recording (value carried over verbatim; it is a recorder sample-loss counter, not a date or time).",
+      "NewSegment_LostSamples: 4": "BrainVision recorder segment boundary annotated with 'LostSamples: 4' in the upstream 00_raw_fif recording (value carried over verbatim; it is a recorder sample-loss counter, not a date or time).",
+      "NewSegment_LostSamples: 5": "BrainVision recorder segment boundary annotated with 'LostSamples: 5' in the upstream 00_raw_fif recording (value carried over verbatim; it is a recorder sample-loss counter, not a date or time).",
+      "NewSegment_LostSamples: 5700": "BrainVision recorder segment boundary annotated with 'LostSamples: 5700' in the upstream 00_raw_fif recording (value carried over verbatim; it is a recorder sample-loss counter, not a date or time).",
+      "NewSegment_LostSamples: 5745": "BrainVision recorder segment boundary annotated with 'LostSamples: 5745' in the upstream 00_raw_fif recording (value carried over verbatim; it is a recorder sample-loss counter, not a date or time).",
+      "NewSegment_LostSamples: 5783": "BrainVision recorder segment boundary annotated with 'LostSamples: 5783' in the upstream 00_raw_fif recording (value carried over verbatim; it is a recorder sample-loss counter, not a date or time).",
+      "NewSegment_LostSamples: 5894": "BrainVision recorder segment boundary annotated with 'LostSamples: 5894' in the upstream 00_raw_fif recording (value carried over verbatim; it is a recorder sample-loss counter, not a date or time).",
+      "NewSegment_LostSamples: 8104": "BrainVision recorder segment boundary annotated with 'LostSamples: 8104' in the upstream 00_raw_fif recording (value carried over verbatim; it is a recorder sample-loss counter, not a date or time).",
+      "Stimulus/S  1": "Marker present in the upstream 00_raw_fif recording; its meaning is not documented in the upstream deposit or paper.",
+      "Stimulus/S  3": "Marker present in the upstream 00_raw_fif recording; its meaning is not documented in the upstream deposit or paper.",
+      "Stimulus/S  7": "Marker present in the upstream 00_raw_fif recording; its meaning is not documented in the upstream deposit or paper.",
+      "Stimulus/S  8": "Marker present in the upstream 00_raw_fif recording; its meaning is not documented in the upstream deposit or paper.",
+      "Stimulus/S 10": "Marker present in the upstream 00_raw_fif recording; its meaning is not documented in the upstream deposit or paper.",
+      "Stimulus/S 11": "Trial start (upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S 13": "Stimulus offset (upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S 14": "Button press (upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S 15": "Button press timeout (upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S 16": "Inter-trial interval (ITI) start (upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S 69": "Marker present in the upstream 00_raw_fif recording; its meaning is not documented in the upstream deposit or paper.",
+      "Stimulus/S103": "Marker present in the upstream 00_raw_fif recording; its meaning is not documented in the upstream deposit or paper.",
+      "Stimulus/S111": "Face stimulus onset: monoscopic viewing, avatar id1, neutral expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S112": "Face stimulus onset: monoscopic viewing, avatar id1, happy expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S113": "Face stimulus onset: monoscopic viewing, avatar id1, angry expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S114": "Face stimulus onset: monoscopic viewing, avatar id1, surprised expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S121": "Face stimulus onset: monoscopic viewing, avatar id2, neutral expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S122": "Face stimulus onset: monoscopic viewing, avatar id2, happy expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S123": "Face stimulus onset: monoscopic viewing, avatar id2, angry expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S124": "Face stimulus onset: monoscopic viewing, avatar id2, surprised expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S131": "Face stimulus onset: monoscopic viewing, avatar id3, neutral expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S132": "Face stimulus onset: monoscopic viewing, avatar id3, happy expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S133": "Face stimulus onset: monoscopic viewing, avatar id3, angry expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S134": "Face stimulus onset: monoscopic viewing, avatar id3, surprised expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S211": "Face stimulus onset: stereoscopic viewing, avatar id1, neutral expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S212": "Face stimulus onset: stereoscopic viewing, avatar id1, happy expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S213": "Face stimulus onset: stereoscopic viewing, avatar id1, angry expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S214": "Face stimulus onset: stereoscopic viewing, avatar id1, surprised expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S221": "Face stimulus onset: stereoscopic viewing, avatar id2, neutral expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S222": "Face stimulus onset: stereoscopic viewing, avatar id2, happy expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S223": "Face stimulus onset: stereoscopic viewing, avatar id2, angry expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S224": "Face stimulus onset: stereoscopic viewing, avatar id2, surprised expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S231": "Face stimulus onset: stereoscopic viewing, avatar id3, neutral expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S232": "Face stimulus onset: stereoscopic viewing, avatar id3, happy expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S233": "Face stimulus onset: stereoscopic viewing, avatar id3, angry expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "Stimulus/S234": "Face stimulus onset: stereoscopic viewing, avatar id3, surprised expression (code SXYZ per upstream data/eeg/00_raw_fif/README.md).",
+      "SyncOff": "Marker present in the upstream 00_raw_fif recording; its meaning is not documented in the upstream deposit or paper.",
+      "SyncOn": "Marker present in the upstream 00_raw_fif recording; its meaning is not documented in the upstream deposit or paper."
     }
   },
+  "value": {
+    "Description": "Integer event code assigned by MNE-BIDS to each trial_type within this file."
+  },
+  "sample": {
+    "Description": "Onset sample index (500 Hz)."
+  },
   "block_type": {
-    "Description": "Trial phase from Unity trial_results.csv (training vs experiment)."
+    "Description": "Trial phase from trial_results.csv block_type (1 = training, 2 = experiment).",
+    "Levels": {
+      "training": "Training trial",
+      "experiment": "Main experiment trial"
+    }
   },
   "block_num": {
-    "Description": "Block index within session."
+    "Description": "Experimental block from trial_results.csv."
   },
   "trial_num": {
-    "Description": "Sequential trial index."
+    "Description": "Trial number from trial_results.csv."
   },
   "viewing_condition": {
-    "Description": "Stereoscopic viewing condition.",
+    "Description": "Viewing condition decoded from the face marker.",
     "Levels": {
       "mono": "Monoscopic",
       "stereo": "Stereoscopic"
     }
   },
   "avatar_id": {
-    "Description": "Virtual face stimulus identity (id1, id2, id3)."
+    "Description": "Face identity decoded from the face marker (id1, id2, id3)."
   },
   "emotion": {
-    "Description": "Facial expression category.",
+    "Description": "Facial expression decoded from the face marker digit 3. Upstream data/eeg/00_raw_fif/README.md and the analysis code define 1 neutral, 2 happy, 3 angry, 4 surprised; note that upstream data/Subjects/README.md lists 2 angry, 3 happy for the same digit. This dataset follows 00_raw_fif/README.md.",
     "Levels": {
       "neutral": "Neutral",
       "happy": "Happy",
@@ -40,13 +109,25 @@
     }
   },
   "selected_emotion": {
-    "Description": "Participant emotion response (-1 if no response)."
+    "Description": "Behavioral response from trial_results.csv selected_emotion, mapped with the same codes as emotion. -1 = no response; 5 = code present upstream but not documented.",
+    "Levels": {
+      "neutral": "Neutral",
+      "happy": "Happy",
+      "angry": "Angry",
+      "surprised": "Surprised",
+      "-1": "No response",
+      "5": "Not documented upstream"
+    }
   },
   "correct_response": {
-    "Description": "Response accuracy (1=correct, 0=incorrect)."
+    "Description": "Response accuracy from trial_results.csv.",
+    "Levels": {
+      "1": "Correct",
+      "0": "Incorrect"
+    }
   },
   "response_time": {
-    "Description": "Response time.",
+    "Description": "Response time from trial_results.csv.",
     "Units": "s"
   }
 }

@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Klotzsche et al., 2025: EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality`.
+Automated signal quality and feasibility summary for `EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

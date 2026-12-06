@@ -8,5 +8,11 @@
   "duration_hours": {
     "Description": "Continuous EEG recording duration.",
     "Units": "h"
+  },
+  "sex": {
+    "Description": "Sex. eLife 108933 reports that all recruited participants were female adults.",
+    "Levels": {
+      "F": "Female"
+    }
   }
 }

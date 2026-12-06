@@ -15,7 +15,7 @@
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
   "TriggerChannelCount": 0,
-  "ManufacturersModelName": "BrainAmp + actiCAP snap 60ch",
+  "ManufacturersModelName": "LiveAmp + actiCAP snap 60ch",
   "SoftwareVersions": "BrainVision Recorder v1.22.0101",
   "TaskDescription": "Emotion recognition of 3D virtual-reality facial expressions (neutral, happy, angry, surprised) across 3 virtual identities under monoscopic and stereoscopic viewing conditions.",
   "HardwareFilters": {

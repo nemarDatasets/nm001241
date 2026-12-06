@@ -1,4 +1,4 @@
-# Klotzsche et al., 2025: EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality
+# EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality
 
 Source repository: https://edmond.mpg.de/dataset.xhtml?persistentId=doi:10.17617/3.cq2vxx (DOI: 10.17617/3.cq2vxx). Licence: CC0-1.0.
 Associated publication: Klotzsche et al. (2025), eLife (DOI: 10.7554/eLife.108933; bioRxiv 10.1101/2025.08.18.670974).
@@ -20,3 +20,14 @@ The study was approved by the ethics committee of the Department of Psychology a
 ## Conversion Notes
 - Converted `data/eeg/00_raw_fif/VR2FEM_S*-raw.fif` to BrainVision BIDS (`500 Hz`), scrubbed `meas_date`/`acq_time`, and aligned `trial_results.csv` columns onto 3-digit face onset triggers (`Stimulus/S111`–`Stimulus/S234`).
 - For `sub-S03`, `sub-S06`, `sub-S19`, `sub-S23` and `sub-S32` the recording holds 741 face triggers against 744 rows in `trial_results.csv` (3 trials per subject have no trigger in the upstream `00_raw_fif` file). Rows were aligned by sequence-matching the 3-digit trigger codes to the CSV `marker` column and confirmed against CSV `start_time` intervals; the 3 unmatched CSV trials per subject are not represented in `*_events.tsv`.
+
+## Authors
+`Authors` in dataset_description.json follows the four creators listed on the Edmond/DataCite record. The associated paper (eLife 108933) has seven authors: Klotzsche, Nasim, Hofmann, Villringer, Nikulin, Sommer and Gaebler.
+
+## Event markers
+All marker strings found in the recordings are listed in `events.json`. Meanings for `Stimulus/S 11`, `S 13`, `S 14`, `S 15`, `S 16` and the face codes `S111`-`S234` come from upstream `data/eeg/00_raw_fif/README.md`. The upstream `data/Subjects/README.md` gives a different order for marker digit 3 (2 angry, 3 happy); this dataset follows `00_raw_fif/README.md`. Rare codes (`S 1`, `S 3`, `S 7`, `S 8`, `S 10`, `S 69`, `S103`, `Master/M  1`, `SyncOn`, `SyncOff`) are kept as recorded and marked as undocumented. `NewSegment_LostSamples: N` markers are recorder segment boundaries with a sample-loss count; two values (1341126662 in sub-S33, 1363214336 in sub-S32) are implausibly large and are kept verbatim.
+
+## Participants
+From eLife 108933: "We acquired data from 34 healthy, young, female adults (age: M = 26.65, SD = 4.56, 5 left-handed). The final sample consisted of data from 33 participants for the EEG analyses (incomplete data for 1 participant) and 17 participants for the eye tracking control analyses (due to technical failure, no eye tracking data were stored for the remaining 16 participants)."
+
+See `sourcedata/README` for the upstream files used and omitted.

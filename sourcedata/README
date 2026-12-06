@@ -1,0 +1,7 @@
+# Source data notes
+
+Source: Edmond doi:10.17617/3.cq2vxx, file vr2f_data.zip (CC0-1.0).
+
+Used: data/eeg/00_raw_fif/VR2FEM_S*-raw.fif (33 participants, S09 absent upstream) and data/Subjects/VR2FEM_S*/MainTask/Unity/S001/trial_results.csv.
+
+Not included (available upstream): raw BrainVision files in data/Subjects/*/MainTask/EEG (the upstream README advises against using them), data/eeg/01_epo, 02_ica, 03_ar and 04_decod derivatives, eye-tracking and motion tracker files, AvatarReview task logs, and trial_results.csv columns not mapped into events.tsv (order, start_time, end_time, tracker file paths).
