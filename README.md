@@ -19,3 +19,4 @@ The study was approved by the ethics committee of the Department of Psychology a
 
 ## Conversion Notes
 - Converted `data/eeg/00_raw_fif/VR2FEM_S*-raw.fif` to BrainVision BIDS (`500 Hz`), scrubbed `meas_date`/`acq_time`, and aligned `trial_results.csv` columns onto 3-digit face onset triggers (`Stimulus/S111`–`Stimulus/S234`).
+- For `sub-S03`, `sub-S06`, `sub-S19`, `sub-S23` and `sub-S32` the recording holds 741 face triggers against 744 rows in `trial_results.csv` (3 trials per subject have no trigger in the upstream `00_raw_fif` file). Rows were aligned by sequence-matching the 3-digit trigger codes to the CSV `marker` column and confirmed against CSV `start_time` intervals; the 3 unmatched CSV trials per subject are not represented in `*_events.tsv`.
