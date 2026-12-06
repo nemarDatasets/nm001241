@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality",
-  "description": "A BIDS-formatted derivative EEG dataset of 33 healthy young adult participants who viewed monoscopic and stereoscopic emotional facial expressions (neutral, happy, angry, surprised) in immersive virtual reality. It contains continuous 500 Hz BrainVision recordings with 60 EEG and 4 EOG channels, plus trial-level behavioral metadata aligned to face-onset event markers. The data support research on the EEG decodability of facial expressions and stereoscopic depth cues.",
-  "methods_description": "Continuous EEG was recorded at 500 Hz from 60 electrodes referenced to FCz with FPz ground, plus 4 EOG channels (LO1, LO2, IO1, IO2), with a hardware low-pass filter at 131 Hz. Participants viewed facial expressions in immersive VR under monoscopic and stereoscopic conditions. Upstream minimally cleansed FIF recordings were converted to BrainVision BIDS, and Unity trial_results.csv metadata were aligned to face-onset triggers.",
+  "description": "A derivative BIDS release of continuous 500 Hz BrainVision EEG (60 scalp electrodes plus 4 EOG channels) from 33 healthy young adults who viewed neutral, happy, angry and surprised facial expressions in monoscopic and stereoscopic depth conditions in immersive virtual reality. Trial-level behavioral metadata from Unity are aligned to face-onset event markers. The dataset supports investigation of the EEG decodability of facial expressions and of stereoscopic depth cues.",
+  "methods_description": "EEG was recorded at 500 Hz with 60 electrodes referenced to FCz (FPz ground) and 4 EOG channels, with a 131 Hz hardware low-pass filter, while participants performed a facial expression task in immersive VR. Upstream minimally cleansed raw FIF files were converted to BrainVision BIDS, and Unity trial_results metadata were aligned to the 3-digit face onset triggers.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -39,10 +39,12 @@
       "term": "stereoscopic depth"
     },
     {
-      "term": "emotion perception"
+      "term": "decoding"
     },
     {
-      "term": "decoding"
+      "term": "Emotions",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
     }
   ],
   "related_identifiers": [
@@ -89,5 +91,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "b2ae9491dce695a82468e12dad73ab6c8e3747dc3aa2152b6c1b25f074e86510"
+  "source_hash": "173d7ae58347d7fa217d16c9ff31e96644f4cb98cfc8441b2e397b7672dd1b61"
 }
