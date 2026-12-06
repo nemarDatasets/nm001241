@@ -1,0 +1,93 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Felix Klotzsche": {
+      "orcid": "0000-0003-3985-2481",
+      "affiliations": [
+        {
+          "name": "Max Planck Institute for Human Cognitive and Brain Sciences",
+          "identifier": "https://ror.org/0387jng26",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Vadim V. Nikulin": {},
+    "Arno Villringer": {
+      "orcid": "0000-0003-2604-2404"
+    },
+    "Michael Gaebler": {
+      "orcid": "0000-0002-4442-5778"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17617/3.cq2vxx",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.7554/eLife.108933",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2025.08.18.670974",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001241",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001241",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Klotzsche et al., 2025: EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "21.93 GB (101 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "EEG recordings from 33 healthy adults who viewed monoscopic and stereoscopic emotional facial expressions (neutral, happy, angry, surprised) in immersive virtual reality. The derivative BIDS dataset provides minimally cleansed continuous 500 Hz BrainVision EEG with 60 scalp electrodes and 4 EOG channels, aligned with Unity trial metadata. It supports research on EEG decodability of facial expressions and stereoscopic depth cues.",
+  "methods_description": "60-channel EEG (referenced to FCz, ground FPz) plus 4 EOG channels was recorded at 500 Hz with a 131 Hz hardware low-pass filter while participants performed a facial expression recognition task in immersive VR. Upstream recordings were minimally cleansed (concatenated multi-part runs, removed broken triggers, renamed EOG channels, easycap-M1 montage) and converted to BrainVision BIDS, with trial metadata aligned to face onset markers.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "virtual reality"
+    },
+    {
+      "term": "facial expressions"
+    },
+    {
+      "term": "stereoscopic depth"
+    },
+    {
+      "term": "emotion recognition"
+    },
+    {
+      "term": "decoding"
+    }
+  ],
+  "source_hash": "7c4afa5413eab96deb5f09d852a0a285cfbe75d9dc39825f490242ae8f0d81cd"
+}
