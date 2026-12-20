@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
-  "title": "EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality",
-  "description": "A derivative BIDS release of 500 Hz BrainVision EEG recordings (60 EEG channels plus 4 EOG channels) from 33 healthy young adult participants who viewed neutral, happy, angry and surprised facial expressions in immersive virtual reality. Faces were presented in monoscopic and stereoscopic depth conditions to study the EEG decodability of facial expressions and their stereoscopic depth cues. Continuous minimally cleansed recordings are provided with trial metadata from the Unity task aligned to face-onset event markers.",
-  "methods_description": "EEG was recorded at 500 Hz with 60 electrodes referenced to FCz (ground FPz) and 4 EOG channels (LO1, LO2, IO1, IO2) while participants performed a facial expression task in an immersive VR headset. Upstream cleansing concatenated multi-part recordings, removed broken triggers, renamed facial EOG channels and attached the easycap-M1 montage. The continuous recordings were converted to BrainVision BIDS and Unity trial_results.csv metadata were aligned to the face-onset triggers.",
+  "pipeline_stage": "enriched",
+  "title": "[Data] EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality",
+  "description": "A BIDS-formatted derivative EEG dataset of 33 healthy young adult female participants who viewed monoscopic and stereoscopic neutral, happy, angry, and surprised facial expressions in immersive virtual reality. It contains 500 Hz BrainVision recordings with 60 EEG and 4 EOG channels, along with trial-level behavioral metadata aligned to stimulus onset markers. The data support investigating the EEG decodability of facial expressions and their stereoscopic depth cues. The associated eLife paper (Klotzsche, Nasim, Hofmann, Villringer, Nikulin, Sommer and Gaebler) describes the study; the source Edmond deposit (10.17617/3.cq2vxx) lists Felix Klotzsche as sole creator.",
+  "methods_description": "EEG was recorded at 500 Hz from 60 scalp electrodes referenced to FCz (FPz ground) plus 4 EOG channels, with a 131 Hz hardware low-pass filter, while participants performed a facial expression task in immersive VR. Upstream minimally cleaned continuous raw data were converted to BrainVision BIDS, and Unity trial results were aligned to face onset triggers.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -39,10 +39,10 @@
       "term": "stereoscopic depth"
     },
     {
-      "term": "emotion"
+      "term": "decoding"
     },
     {
-      "term": "decoding"
+      "term": "emotion perception"
     }
   ],
   "related_identifiers": [
@@ -59,7 +59,7 @@
     {
       "identifier": "10.1101/2025.08.18.670974",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001241",
@@ -90,5 +90,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "6bc4d0f0318bafcf2ce13f0377cf30fec5f9ebf0e46882c30805a352680265dd"
+  "source_hash": "3dc8a651d50d3c3a76a639fec9c30a6d43a57ca4cde6d4c98674de9445c0130e"
 }
