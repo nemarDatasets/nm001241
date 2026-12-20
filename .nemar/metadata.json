@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "[Data] EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality",
-  "description": "A derivative BIDS EEG dataset of 500 Hz BrainVision recordings from 33 healthy young adult female participants. Participants viewed monoscopic and stereoscopic neutral, happy, angry, and surprised facial expressions in immersive virtual reality. The recordings include 60 EEG and 4 EOG channels, with Unity trial metadata aligned to face-onset markers, supporting research on EEG decoding of facial expressions and stereoscopic depth cues.",
-  "methods_description": "Continuous EEG was recorded at 500 Hz from 60 electrodes referenced to FCz with FPz ground, plus 4 EOG channels (LO1, LO2, IO1, IO2), while participants performed a facial expression task in immersive VR. Upstream minimally cleaned raw FIF files were converted to BrainVision BIDS, and Unity trial_results.csv metadata were aligned onto face onset triggers.",
+  "description": "Continuous 500 Hz EEG recordings (60 EEG and 4 EOG channels) from 33 healthy young adult female participants viewing neutral, happy, angry and surprised facial expressions in immersive virtual reality. Faces were presented in monoscopic and stereoscopic depth conditions, and the dataset supports studying the EEG decodability of facial expressions and their stereoscopic depth cues. This BIDS derivative converts the minimally cleaned raw recordings from the original Edmond deposit (sole dataset creator: Felix Klotzsche) and aligns Unity trial metadata with the face-onset event markers. The associated eLife paper (Klotzsche, Nasim, Hofmann, Villringer, Nikulin, Sommer and Gaebler) describes the study; its authors are publication authors and are not all listed as dataset creators.",
+  "methods_description": "EEG was recorded with BrainVision at 500 Hz from 60 scalp electrodes referenced to FCz (FPz ground) plus 4 EOG channels (LO1, LO2, IO1, IO2), with a 131 Hz hardware low-pass filter. Participants performed a facial expression task in an immersive VR headset. Upstream cleaning concatenated multi-part recordings, removed broken triggers, renamed the facial EOG channels and attached the easycap-M1 montage.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -42,13 +42,19 @@
       "term": "decoding"
     },
     {
-      "term": "emotion"
+      "term": "Facial Expression",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005149"
     },
     {
-      "term": "multivariate pattern analysis"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "depth perception"
+      "term": "Virtual Reality",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069550"
     }
   ],
   "related_identifiers": [
@@ -96,5 +102,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "1373be0fbe58124ef7a6451022339c1b802de77d5a6cd41d108bc6638dcbe62e"
+  "source_hash": "bbdbc4b904061435bcdd3c0173822c3c93938c5fe6a02fd733acdaa3abb504da"
 }
