@@ -1,6 +1,6 @@
 {
   "Name": "[Data] EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality",
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC0-1.0",
@@ -8,7 +8,7 @@
     "Felix Klotzsche"
   ],
   "EthicsApprovals": [
-    "The study was approved by the ethics committee of the Department of Psychology at the Humboldt-Universität zu Berlin and participants provided their written consent prior to participation."
+    "The study was approved by the ethics committee of the Department of Psychology at the Humboldt-Universit\u00e4t zu Berlin and participants provided their written consent prior to participation."
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.7554/eLife.108933",

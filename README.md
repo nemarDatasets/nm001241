@@ -3,7 +3,7 @@
 Source repository: https://edmond.mpg.de/dataset.xhtml?persistentId=doi:10.17617/3.cq2vxx (DOI: 10.17617/3.cq2vxx). Licence: CC0-1.0.
 Associated publication: Klotzsche et al. (2025), eLife (DOI: 10.7554/eLife.108933; bioRxiv 10.1101/2025.08.18.670974).
 
-This derivative BIDS EEG dataset contains 500 Hz BrainVision recordings (60 EEG electrodes referenced to FCz with FPz ground, plus 4 EOG channels LO1, LO2, IO1, IO2; hardware low-pass filter 131 Hz) from 33 healthy adult participants (51.0858 hours total) viewing monoscopic and stereoscopic emotional facial expressions in immersive VR. Per the upstream Edmond deposit (`README.txt` and `eioe/vr2f` `clean_raws.py`), `data/eeg/00_raw_fif/` is the authors' minimally cleansed continuous raw EEG cohort (concatenating multi-part runs for S02/S34, removing broken acquisition triggers, renaming facial EOG channels, and attaching the `easycap-M1` montage; S09 had incomplete data upstream and was excluded by the authors).
+This derivative BIDS EEG dataset contains 500 Hz BrainVision recordings (64 channels per recording: 60 EEG electrodes referenced to FCz with FPz ground plus 4 EOG channels LO1, LO2, IO1, IO2; hardware low-pass filter 131 Hz) from 33 healthy adult participants (51.0858 hours total) viewing monoscopic and stereoscopic emotional facial expressions in immersive VR. Per the upstream Edmond deposit (`README.txt` and `eioe/vr2f` `clean_raws.py`), `data/eeg/00_raw_fif/` is the authors' minimally cleansed continuous raw EEG cohort (concatenating multi-part runs for S02/S34, removing broken acquisition triggers, renaming facial EOG channels, and attaching the `easycap-M1` montage; S09 had incomplete data upstream and was excluded by the authors).
 
 ## Scope
 All 33 EEG recordings present in `data/eeg/00_raw_fif/` (`VR2FEM_S01`–`VR2FEM_S08`, `VR2FEM_S10`–`VR2FEM_S34`) are converted to BrainVision BIDS with behavioral metadata from `MainTask/Unity/S001/trial_results.csv`. Epoched/ICA/AutoReject/decoding derivatives (`01_epo/`, `02_ica/`, `03_ar/`, `04_decod/`) and raw Unity eye-tracking/motion trackers are omitted and remain available on Edmond.
@@ -31,3 +31,10 @@ All marker strings found in the recordings are listed in `events.json`. Meanings
 From eLife 108933: all enrolled volunteers were healthy, young, female adults (thirty-four recruited; age: M = 26.65, SD = 4.56, five left-handed). This BIDS release contains all 33 participants included in the EEG analyses (S09 was excluded upstream due to incomplete recordings; an eye-tracking control subset of seventeen cases with usable gaze data is omitted here).
 
 See `sourcedata/README` for the upstream files used and omitted.
+
+## File organization
+
+- `dataset_description.json`, `CHANGES`, `LICENSE`, `README.md`, `events.json`, `participants.tsv`, `participants.json`: BIDS root metadata, official CC0-1.0 license text, shared event definitions, and participant table for all 33 included subjects (`sub-S01`–`sub-S08`, `sub-S10`–`sub-S34`).
+- `sub-SXX/sub-SXX_scans.tsv` and `sub-SXX/eeg/`: Per-subject continuous BrainVision EEG recordings (33 recordings, 64 channels per recording at 500 Hz) with `.vhdr`, `.vmrk`, `.eeg`, `*_eeg.json`, `*_channels.tsv`, `*_events.tsv`, and `*_space-CapTrak_electrodes.{tsv,json}` / `*_coordsystem.json`.
+- `sourcedata/README`: Inventory of upstream Edmond files used and omitted.
+- `derivatives/neuralreport/`: Automated NeuralReport QC outputs generated during curation, not part of the upstream Edmond release.

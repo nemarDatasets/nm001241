@@ -2,9 +2,6 @@
   "participant_id": {
     "Description": "BIDS participant identifier (S01-S08, S10-S34)."
   },
-  "upstream_id": {
-    "Description": "Original VR2FEM_Sxx identifier from Edmond doi:10.17617/3.cq2vxx."
-  },
   "duration_hours": {
     "Description": "Continuous EEG recording duration.",
     "Units": "h"

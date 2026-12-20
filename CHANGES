@@ -1,3 +1,7 @@
+1.0.5	2026-12-20
+  - Removed upstream_id crosswalk column from participants.tsv and participants.json.
+  - Stated 64 channels per recording explicitly and added File organization section to README.md.
+
 1.0.4	2026-12-20
   - Write official NEMAR CC0-1.0 LICENSE file, align Name with upstream Edmond/DataCite title, update GeneratedBy[0].CodeURL to https://github.com/eioe/vr2f, and normalize CHANGES headers to tab-delimited format.
 
