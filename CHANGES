@@ -1,14 +1,17 @@
+1.0.4	2026-12-20
+  - Write official NEMAR CC0-1.0 LICENSE file, align Name with upstream Edmond/DataCite title, update GeneratedBy[0].CodeURL to https://github.com/eioe/vr2f, and normalize CHANGES headers to tab-delimited format.
+
 1.0.3	2026-12-20
   - Align Authors in dataset_description.json with sole creator Felix Klotzsche on Edmond v1.0 / DataCite (10.17617/3.cq2vxx), pin SourceDatasets[0].Version=1.0, and update README.md Authors section.
 
-1.0.2 2026-12-06
+1.0.2	2026-12-06
   - Name set to the Edmond/DataCite title without author prefix.
   - events.json now lists all 58 trial_type values found in the recordings with upstream-documented meanings; per-subject events.json sidecars removed (33).
   - Added sourcedata/README and README notes on authors, participants and event markers.
   - participants.tsv: added sex=F (eLife 108933); *_eeg.json ManufacturersModelName corrected to LiveAmp (33 files); *_channels.tsv low_cutoff set to n/a (33 files).
 
-1.0.1 2026-12-06
+1.0.1	2026-12-06
   - Aligned trial_results.csv behavioral columns onto face triggers for sub-S03, sub-S06, sub-S19, sub-S23 and sub-S32 (741 triggers vs 744 CSV rows) using marker-sequence alignment checked against CSV start_time intervals; unmatched CSV trials: sub-S03: CSV trial(s) [385, 386, 387]; sub-S06: CSV trial(s) [611, 612, 613]; sub-S19: CSV trial(s) [486, 487, 488]; sub-S23: CSV trial(s) [209, 611, 612]; sub-S32: CSV trial(s) [431, 432, 433].
 
-1.0.0 2026-12-06
+1.0.0	2026-12-06
   - Converted 33 continuous raw-cleansed EEG recordings (00_raw_fif) from Edmond doi:10.17617/3.cq2vxx (CC0-1.0) to BrainVision BIDS with behavioral trial alignment and verbatim Humboldt-Universität zu Berlin ethics approval.
