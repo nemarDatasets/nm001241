@@ -1,3 +1,6 @@
+1.0.3	2026-12-20
+  - Align Authors in dataset_description.json with sole creator Felix Klotzsche on Edmond v1.0 / DataCite (10.17617/3.cq2vxx), pin SourceDatasets[0].Version=1.0, and update README.md Authors section.
+
 1.0.2 2026-12-06
   - Name set to the Edmond/DataCite title without author prefix.
   - events.json now lists all 58 trial_type values found in the recordings with upstream-documented meanings; per-subject events.json sidecars removed (33).

@@ -22,7 +22,7 @@ The study was approved by the ethics committee of the Department of Psychology a
 - For `sub-S03`, `sub-S06`, `sub-S19`, `sub-S23` and `sub-S32` the recording holds 741 face triggers against 744 rows in `trial_results.csv` (3 trials per subject have no trigger in the upstream `00_raw_fif` file). Rows were aligned by sequence-matching the 3-digit trigger codes to the CSV `marker` column and confirmed against CSV `start_time` intervals; the 3 unmatched CSV trials per subject are not represented in `*_events.tsv`.
 
 ## Authors
-`Authors` in dataset_description.json follows the four creators listed on the Edmond/DataCite record. The associated paper (eLife 108933) has seven authors: Klotzsche, Nasim, Hofmann, Villringer, Nikulin, Sommer and Gaebler.
+`Authors` in dataset_description.json lists Felix Klotzsche, matching the sole creator listed on the Edmond v1.0 and DataCite records for 10.17617/3.cq2vxx. Separately, the associated paper (eLife 108933) has seven authors: Klotzsche, Nasim, Hofmann, Villringer, Nikulin, Sommer and Gaebler.
 
 ## Event markers
 All marker strings found in the recordings are listed in `events.json`. Meanings for `Stimulus/S 11`, `S 13`, `S 14`, `S 15`, `S 16` and the face codes `S111`-`S234` come from upstream `data/eeg/00_raw_fif/README.md`. The upstream `data/Subjects/README.md` gives a different order for marker digit 3 (2 angry, 3 happy); this dataset follows `00_raw_fif/README.md`. Rare codes (`S 1`, `S 3`, `S 7`, `S 8`, `S 10`, `S 69`, `S103`, `Master/M  1`, `SyncOn`, `SyncOff`) are kept as recorded and marked as undocumented. `NewSegment_LostSamples: N` markers are recorder segment boundaries with a sample-loss count; two values (1341126662 in sub-S33, 1363214336 in sub-S32) are implausibly large and are kept verbatim.
