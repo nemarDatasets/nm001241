@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "[Data] EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality",
-  "description": "A BIDS-formatted derivative EEG dataset of 33 healthy young adult female participants who viewed monoscopic and stereoscopic neutral, happy, angry, and surprised facial expressions in immersive virtual reality. It contains 500 Hz BrainVision recordings with 60 EEG and 4 EOG channels, along with trial-level behavioral metadata aligned to stimulus onset markers. The data support investigating the EEG decodability of facial expressions and their stereoscopic depth cues. The associated eLife paper (Klotzsche, Nasim, Hofmann, Villringer, Nikulin, Sommer and Gaebler) describes the study; the source Edmond deposit (10.17617/3.cq2vxx) lists Felix Klotzsche as sole creator.",
-  "methods_description": "EEG was recorded at 500 Hz from 60 scalp electrodes referenced to FCz (FPz ground) plus 4 EOG channels, with a 131 Hz hardware low-pass filter, while participants performed a facial expression task in immersive VR. Upstream minimally cleaned continuous raw data were converted to BrainVision BIDS, and Unity trial results were aligned to face onset triggers.",
+  "description": "A derivative BIDS EEG dataset of 500 Hz BrainVision recordings from 33 healthy young adult female participants. Participants viewed monoscopic and stereoscopic neutral, happy, angry, and surprised facial expressions in immersive virtual reality. The recordings include 60 EEG and 4 EOG channels, with Unity trial metadata aligned to face-onset markers, supporting research on EEG decoding of facial expressions and stereoscopic depth cues.",
+  "methods_description": "Continuous EEG was recorded at 500 Hz from 60 electrodes referenced to FCz with FPz ground, plus 4 EOG channels (LO1, LO2, IO1, IO2), while participants performed a facial expression task in immersive VR. Upstream minimally cleaned raw FIF files were converted to BrainVision BIDS, and Unity trial_results.csv metadata were aligned onto face onset triggers.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -42,7 +42,13 @@
       "term": "decoding"
     },
     {
-      "term": "emotion perception"
+      "term": "emotion"
+    },
+    {
+      "term": "multivariate pattern analysis"
+    },
+    {
+      "term": "depth perception"
     }
   ],
   "related_identifiers": [
@@ -59,7 +65,7 @@
     {
       "identifier": "10.1101/2025.08.18.670974",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001241",
@@ -90,5 +96,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "3dc8a651d50d3c3a76a639fec9c30a6d43a57ca4cde6d4c98674de9445c0130e"
+  "source_hash": "1373be0fbe58124ef7a6451022339c1b802de77d5a6cd41d108bc6638dcbe62e"
 }
