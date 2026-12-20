@@ -1,5 +1,5 @@
 {
-  "Name": "EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality",
+  "Name": "[Data] EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality",
   "Version": "1.0.3",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
@@ -25,7 +25,7 @@
     {
       "Name": "vr2f clean_raws.py (upstream)",
       "Description": "Upstream authors concatenated multi-part BrainVision recordings (S02, S34), removed broken acquisition triggers, mapped facial EOG channels (AF7/AF8/FT9/FT10 -> IO1/IO2/LO1/LO2), and attached easycap-M1 montage into data/eeg/00_raw_fif/.",
-      "CodeURL": "https://github.com/eioe/vr2f/blob/main/code/vr2f/cleansing/clean_raws.py"
+      "CodeURL": "https://github.com/eioe/vr2f"
     },
     {
       "Name": "nemar-digestion-framework (build_cq2vxx.py)",

@@ -1,4 +1,4 @@
-# EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality
+# [Data] EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality
 
 Source repository: https://edmond.mpg.de/dataset.xhtml?persistentId=doi:10.17617/3.cq2vxx (DOI: 10.17617/3.cq2vxx). Licence: CC0-1.0.
 Associated publication: Klotzsche et al. (2025), eLife (DOI: 10.7554/eLife.108933; bioRxiv 10.1101/2025.08.18.670974).
