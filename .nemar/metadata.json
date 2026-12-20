@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality",
-  "description": "A derivative BIDS release of continuous 500 Hz BrainVision EEG (60 scalp electrodes plus 4 EOG channels) from 33 healthy young adults who viewed neutral, happy, angry and surprised facial expressions in monoscopic and stereoscopic depth conditions in immersive virtual reality. Trial-level behavioral metadata from Unity are aligned to face-onset event markers. The dataset supports investigation of the EEG decodability of facial expressions and of stereoscopic depth cues.",
-  "methods_description": "EEG was recorded at 500 Hz with 60 electrodes referenced to FCz (FPz ground) and 4 EOG channels, with a 131 Hz hardware low-pass filter, while participants performed a facial expression task in immersive VR. Upstream minimally cleansed raw FIF files were converted to BrainVision BIDS, and Unity trial_results metadata were aligned to the 3-digit face onset triggers.",
+  "description": "A derivative BIDS release of 500 Hz BrainVision EEG recordings (60 EEG channels plus 4 EOG channels) from 33 healthy young adult participants who viewed neutral, happy, angry and surprised facial expressions in immersive virtual reality. Faces were presented in monoscopic and stereoscopic depth conditions to study the EEG decodability of facial expressions and their stereoscopic depth cues. Continuous minimally cleansed recordings are provided with trial metadata from the Unity task aligned to face-onset event markers.",
+  "methods_description": "EEG was recorded at 500 Hz with 60 electrodes referenced to FCz (ground FPz) and 4 EOG channels (LO1, LO2, IO1, IO2) while participants performed a facial expression task in an immersive VR headset. Upstream cleansing concatenated multi-part recordings, removed broken triggers, renamed facial EOG channels and attached the easycap-M1 montage. The continuous recordings were converted to BrainVision BIDS and Unity trial_results.csv metadata were aligned to the face-onset triggers.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -39,12 +39,10 @@
       "term": "stereoscopic depth"
     },
     {
-      "term": "decoding"
+      "term": "emotion"
     },
     {
-      "term": "Emotions",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
+      "term": "decoding"
     }
   ],
   "related_identifiers": [
@@ -89,7 +87,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "173d7ae58347d7fa217d16c9ff31e96644f4cb98cfc8441b2e397b7672dd1b61"
+  "source_hash": "6bc4d0f0318bafcf2ce13f0377cf30fec5f9ebf0e46882c30805a352680265dd"
 }
