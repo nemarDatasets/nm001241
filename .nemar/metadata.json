@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "[Data] EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality",
-  "description": "A BIDS-formatted derivative EEG dataset of 33 healthy, young, female adult participants (age M = 26.65, SD = 4.56) viewing neutral, happy, angry, and surprised facial expressions in monoscopic and stereoscopic depth conditions in immersive virtual reality. It contains continuous 500 Hz BrainVision recordings (60 EEG and 4 EOG channels) with trial metadata from the Unity task aligned to stimulus onset markers. The data support investigation of EEG decodability of facial expressions and stereoscopic depth cues.",
-  "methods_description": "Continuous EEG was recorded at 500 Hz with 60 electrodes referenced to FCz (FPz ground) plus 4 EOG channels (LO1, LO2, IO1, IO2). Participants performed a facial expression task in immersive VR. Upstream minimal cleaning concatenated multi-part recordings, removed broken triggers, renamed facial EOG channels and attached an easycap-M1 montage. Unity trial results were aligned to face onset triggers during BIDS conversion.",
+  "description": "A BIDS-formatted EEG dataset of 33 healthy young adult female participants viewing monoscopic and stereoscopic emotional facial expressions (neutral, happy, angry, surprised) in immersive virtual reality. It contains continuous 500 Hz BrainVision recordings with 60 EEG and 4 EOG channels, plus trial metadata from the Unity task. It is a derivative conversion of the minimally cleaned raw recordings from the original Edmond deposit, supporting study of EEG decodability of facial expressions and stereoscopic depth cues.",
+  "methods_description": "EEG was recorded at 500 Hz with 60 electrodes referenced to FCz (ground FPz) and 4 EOG channels (LO1, LO2, IO1, IO2), with a hardware low-pass filter of 131 Hz. Participants performed a facial expression recognition task in immersive VR with monoscopic and stereoscopic depth conditions. Trial metadata from Unity were aligned to the face onset triggers.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -20,25 +20,31 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "EEG",
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "virtual reality"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "facial expressions"
+      "term": "virtual reality",
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "stereoscopic depth"
+      "term": "facial expressions",
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "emotion"
+      "term": "stereoscopic depth",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "emotion",
+      "subject_scheme": "MeSH"
     },
     {
       "term": "decoding"
-    },
-    {
-      "term": "face perception"
     }
   ],
   "related_identifiers": [
@@ -55,7 +61,7 @@
     {
       "identifier": "10.1101/2025.08.18.670974",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001241",
@@ -86,5 +92,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d512b04f22adca9e10653887055e1aeee14a43905140a04acb5315778e48563d"
+  "source_hash": "7466c537a9c2f6b9b414eb8c668ad1a16c80b311ad39f0bbac52b0442bd55539"
 }
