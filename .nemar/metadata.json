@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "[Data] EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality",
-  "description": "Continuous 500 Hz BrainVision EEG recordings (60 EEG and 4 EOG channels) from 33 healthy young adult female participants viewing neutral, happy, angry, and surprised facial expressions in immersive virtual reality. Faces were shown in monoscopic and stereoscopic depth conditions, and trial metadata from the Unity task are aligned to the face-onset event markers. This is a BIDS derivative of the Edmond deposit, converted from the minimally cleaned raw recordings.",
-  "methods_description": "EEG was recorded at 500 Hz with 60 scalp electrodes referenced to FCz (FPz ground) plus 4 EOG channels (LO1, LO2, IO1, IO2), with a hardware low-pass filter of 131 Hz. Participants performed a facial expression recognition task in immersive VR. Upstream cleaning concatenated multi-part recordings, removed broken triggers, and attached the easycap-M1 montage. Unity trial results were then aligned to the face onset triggers.",
+  "description": "A BIDS-formatted derivative EEG dataset of 33 healthy, young, female adult participants (age M = 26.65, SD = 4.56) viewing neutral, happy, angry, and surprised facial expressions in monoscopic and stereoscopic depth conditions in immersive virtual reality. It contains continuous 500 Hz BrainVision recordings (60 EEG and 4 EOG channels) with trial metadata from the Unity task aligned to stimulus onset markers. The data support investigation of EEG decodability of facial expressions and stereoscopic depth cues.",
+  "methods_description": "Continuous EEG was recorded at 500 Hz with 60 electrodes referenced to FCz (FPz ground) plus 4 EOG channels (LO1, LO2, IO1, IO2). Participants performed a facial expression task in immersive VR. Upstream minimal cleaning concatenated multi-part recordings, removed broken triggers, renamed facial EOG channels and attached an easycap-M1 montage. Unity trial results were aligned to face onset triggers during BIDS conversion.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -32,16 +32,13 @@
       "term": "stereoscopic depth"
     },
     {
-      "term": "stereoscopy"
-    },
-    {
-      "term": "face perception"
+      "term": "emotion"
     },
     {
       "term": "decoding"
     },
     {
-      "term": "emotion"
+      "term": "face perception"
     }
   ],
   "related_identifiers": [
@@ -58,7 +55,7 @@
     {
       "identifier": "10.1101/2025.08.18.670974",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001241",
@@ -89,5 +86,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4775a617a78136836b0c1208300100b891fd648b9c57af4d1a30d26c543de74d"
+  "source_hash": "d512b04f22adca9e10653887055e1aeee14a43905140a04acb5315778e48563d"
 }
