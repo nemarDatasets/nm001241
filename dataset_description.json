@@ -8,7 +8,7 @@
     "Felix Klotzsche"
   ],
   "EthicsApprovals": [
-    "The study was approved by the ethics committee of the Department of Psychology at the Humboldt-Universit\u00e4t zu Berlin and participants provided their written consent prior to participation."
+    "The study was approved by the ethics committee of the Department of Psychology at the Humboldt-Universität zu Berlin and participants provided their written consent prior to participation."
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.7554/eLife.108933",
@@ -32,5 +32,6 @@
       "Description": "Converted upstream 00_raw_fif continuous EEG+EOG recordings to BrainVision BIDS, scrubbed meas_date/acq_time, and aligned Unity trial_results.csv metadata onto Stimulus/S1xx-S2xx face onset markers."
     }
   ],
-  "HowToAcknowledge": "Please cite Klotzsche et al. (2025), eLife (doi:10.7554/eLife.108933), and Edmond doi:10.17617/3.cq2vxx."
+  "HowToAcknowledge": "Please cite Klotzsche et al. (2025), eLife (doi:10.7554/eLife.108933), and Edmond doi:10.17617/3.cq2vxx.",
+  "DatasetDOI": "10.82901/nemar.nm001241"
 }
