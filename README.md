@@ -12,7 +12,7 @@ All 33 EEG recordings present in `data/eeg/00_raw_fif/` (`VR2FEM_S01`–`VR2FEM_
 - `task-faces`: Immersive VR facial expression recognition task across neutral, happy, angry, and surprised expressions in monoscopic and stereoscopic depth conditions.
 
 ## Derivatives (NeuralReport QC)
-- `derivatives/neuralreport/`: automated EEG quality control and feasibility summary (`README.md`, `dataset_description.json`, sanitized inline-SVG `report.html`, and `summary.json`) generated during curation by `nemar-digestion-framework` (`NeuralReport` light tier). This directory is not part of the upstream Edmond deposit.
+- `derivatives/neuralreport/`: automated EEG quality control and feasibility summary (`README.md`, `dataset_description.json`, sanitized inline-SVG `report.html`, and `summary.json`) generated during curation (`NeuralReport` light tier). This directory is not part of the upstream Edmond deposit.
 
 ## Ethics
 The study was approved by the ethics committee of the Department of Psychology at the Humboldt-Universität zu Berlin and participants provided their written consent prior to participation.

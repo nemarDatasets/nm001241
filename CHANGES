@@ -1,3 +1,6 @@
+1.0.7	2026-12-21
+  - Replaced internal pipeline/script names in dataset_description.json GeneratedBy and README.md.
+
 1.0.6	2026-12-21
   - Assigned a globally consistent integer `value` code (1..58) per `trial_type` across all 33 `*_events.tsv` files (replacing MNE-BIDS per-recording sequential codes), and pruned non-creator authors from `.nemar/metadata.json` to match `dataset_description.json`.
 

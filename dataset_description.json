@@ -1,6 +1,6 @@
 {
   "Name": "[Data] EEG-decodability of facial expressions and their stereoscopic depth cues in immersive virtual reality",
-  "Version": "1.0.6",
+  "Version": "1.0.7",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC0-1.0",
@@ -28,7 +28,7 @@
       "CodeURL": "https://github.com/eioe/vr2f"
     },
     {
-      "Name": "nemar-digestion-framework (build_cq2vxx.py)",
+      "Name": "BIDS EEG conversion",
       "Description": "Converted upstream 00_raw_fif continuous EEG+EOG recordings to BrainVision BIDS, scrubbed meas_date/acq_time, and aligned Unity trial_results.csv metadata onto Stimulus/S1xx-S2xx face onset markers."
     }
   ],
