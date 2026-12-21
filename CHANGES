@@ -1,3 +1,6 @@
+1.0.6	2026-12-21
+  - Assigned a globally consistent integer `value` code (1..58) per `trial_type` across all 33 `*_events.tsv` files (replacing MNE-BIDS per-recording sequential codes), and pruned non-creator authors from `.nemar/metadata.json` to match `dataset_description.json`.
+
 1.0.5	2026-12-20
   - Removed upstream_id crosswalk column from participants.tsv and participants.json.
   - Stated 64 channels per recording explicitly and added File organization section to README.md.
